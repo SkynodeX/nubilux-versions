@@ -1,9 +1,70 @@
 {
   "paper": {
-    "1.21": "https://api.papermc.io/v2/projects/paper/versions/1.21/builds/130/downloads/paper-1.21-130.jar",
-    "1.20.4": "https://api.papermc.io/v2/projects/paper/versions/1.20.4/builds/496/downloads/paper-1.20.4-496.jar"
+    "1.21.4": "auto",
+    "1.21.3": "auto",
+    "1.21.1": "auto",
+    "1.20.6": "auto",
+    "1.20.4": "auto",
+    "1.20.2": "auto",
+    "1.20.1": "auto",
+    "1.19.4": "auto",
+    "1.19.3": "auto",
+    "1.19.2": "auto",
+    "1.19.1": "auto",
+    "1.19": "auto",
+    "1.18.2": "auto",
+    "1.18.1": "auto",
+    "1.17.1": "auto",
+    "1.16.5": "auto",
+    "1.15.2": "auto",
+    "1.14.4": "auto",
+    "1.13.2": "auto",
+    "1.12.2": "auto",
+    "1.11.2": "auto",
+    "1.10.2": "auto",
+    "1.9.4": "auto",
+    "1.8.8": "auto"
   },
   "purpur": {
-    "1.20.4": "https://api.purpurmc.org/v2/purpur/1.20.4/latest/download"
+    "1.21.4": "auto",
+    "1.21.1": "auto",
+    "1.20.6": "auto",
+    "1.20.4": "auto",
+    "1.20.2": "auto",
+    "1.20.1": "auto",
+    "1.19.4": "auto",
+    "1.19.2": "auto",
+    "1.18.2": "auto",
+    "1.17.1": "auto",
+    "1.16.5": "auto"
+  },
+  "spigot": {
+    "1.21.4": "auto",
+    "1.21.3": "auto",
+    "1.21.1": "auto",
+    "1.20.6": "auto",
+    "1.20.4": "auto",
+    "1.20.2": "auto",
+    "1.20.1": "auto",
+    "1.19.4": "auto",
+    "1.19.2": "auto",
+    "1.18.2": "auto",
+    "1.17.1": "auto",
+    "1.16.5": "auto",
+    "1.15.2": "auto",
+    "1.14.4": "auto",
+    "1.13.2": "auto",
+    "1.12.2": "auto",
+    "1.8.8": "auto"
+  },
+  "velocity": {
+    "3.4.0-SNAPSHOT": "auto",
+    "3.3.0-SNAPSHOT": "auto"
+  },
+  "bungeecord": {
+    "latest": "auto"
+  },
+  "waterfall": {
+    "1.20": "auto"
   }
 }
